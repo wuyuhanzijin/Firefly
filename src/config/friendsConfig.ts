@@ -94,6 +94,15 @@ export const friendsConfig: FriendLink[] = [
 		weight: 993,
 		enabled: true,
 	},
+	{
+		title: "TuanBLOG",
+		imgurl: "https://image.linyunlink.top/links/starsalt.jpg",
+		desc: "相信奇迹的人，本身就和奇迹一样了不起！",
+		siteurl: "https://blog.starsalt.cc/",
+		tags: ["友人"],
+		weight: 992,
+		enabled: true,
+	},
 ];
 
 // 获取启用的友链并进行排序
